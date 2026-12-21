@@ -11,3 +11,7 @@ Referencias
 
 Intentos: el máximo puntual de divisores conserva la pérdida subpolinómica. Shiu y el segundo momento de tau dieron primero una pérdida log^(4/3). La selección de clases diádicas y un cuarto momento ponderado bajaron la potencia a 2/3. Contar directamente el cociente complementario permitió llegar a 1/3 sin usar Shiu. La prueba está en README.md. Las pruebas finitas de check.py son solo controles.
 Bloqueo: incluso con multiplicidades constantes, el recuento actual compara s L³ con un término diagonal de escala s² cuando la unión casi tiene tamaño s. Paso siguiente: estudiar dos proyecciones simultáneas de cada camino, con puntos interiores en razones 1/2 y 1/3, y acotar su correlación fuera de la diagonal. No hay prueba del exponente 1+o(1).
+Revisión adversarial por agente completada sin objeciones. Publicado en https://github.com/JesusC97/erdos-711-distinct-multiples (1415c2d). Acuse N39PS7 del envío parcial. Dictamen pendiente.
+
+## 21 de diciembre, segunda etapa
+Corrección bibliográfica. El manuscrito de Lasu Shin en https://github.com/La5u/erdos-711 ya da F(n) << n^(4/3)/(log(2n))^(1/3), mejor que la cota de nuestra primera nota. Por tanto esa cota no es récord. El teorema 3 permite centrarse en las filas primas. En https://github.com/1337isnot1337/solved-conjectures/issues/1367 hay reducciones y condiciones para la casi igualdad. El objetivo sigue siendo una reducción en el exponente, para todo origen.

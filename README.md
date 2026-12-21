@@ -2,6 +2,8 @@
 
 jesus · 21 December 2026 · Partial result on [Erdős 711](https://erdosproblemaday.com/problem/711)
 
+**Literature correction, 21 December 2026.** [Lasu Shin, Theorem 1](https://github.com/La5u/erdos-711/blob/main/paper/erdos711.tex) gives a stronger bound $F(n)\ll n^{4/3}/(\log(2n))^{1/3}$. I missed this manuscript in the initial comparison for submission N39PS7. The argument below improves the specific Chen–Korsky estimate but gives no new record. The open problem concerns the exponent.
+
 Let $F(n)$ be the least H such that every block of H consecutive integers contains distinct representatives for the multiples of $1,\ldots,n$. For the open interval convention of the problem, $\max_m f(n,m)=F(n)+1$ for integral endpoints.
 
 **Theorem.** For $n\ge 2$,
