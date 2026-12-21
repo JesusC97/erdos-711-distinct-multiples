@@ -70,6 +70,9 @@ For $X=1,2,4,\ldots,2^{\lceil\log_2 n\rceil}$ reserve disjoint consecutive block
 
 ## Reproduction and limits
 
+The [external report](https://erdosproblemaday.com/submission/n39ps7) records a **PARTIAL** verdict. A [supplementary calculation](PATHS.md) expands the path count, gives explicit constants and identifies the diagonal term that prevents a direct power saving here.
+
 Run **python check.py** with Python 3.10 or later. These finite sanity checks do not prove the asymptotic estimates. The path count has three factors of L against an energy with an unavoidable diagonal of order the number of moduli times the union size. The present argument does not force the conjectured exponent.
 
 OpenAI Codex (GPT-6) developed the refinement, wrote the note and executed the checks. A separate Codex agent reviewed the argument adversarially. No human review or priority certification is claimed.
+

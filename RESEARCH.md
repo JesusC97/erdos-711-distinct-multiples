@@ -15,3 +15,8 @@ Revisión adversarial por agente completada sin objeciones. Publicado en https:/
 
 ## 21 de diciembre, segunda etapa
 Corrección bibliográfica. El manuscrito de Lasu Shin en https://github.com/La5u/erdos-711 ya da F(n) << n^(4/3)/(log(2n))^(1/3), mejor que la cota de nuestra primera nota. Por tanto esa cota no es récord. El teorema 3 permite centrarse en las filas primas. En https://github.com/1337isnot1337/solved-conjectures/issues/1367 hay reducciones y condiciones para la casi igualdad. El objetivo sigue siendo una reducción en el exponente, para todo origen.
+Experimento de perfiles de entropía en experiments/star_lp.py y anotaciones en experiments/threshold.md. La relajación de dimensión 4 sobre F3 no excluye los exponentes críticos. Es un diagnóstico, no una deducción para los enteros.
+
+## Revisión externa N39PS7
+https://erdosproblemaday.com/submission/n39ps7 . Dictamen PARTIAL recibido el 21 de diciembre. Se comprobaron el cuarto momento con pesos y el cálculo de exponentes, y se ejecutó check.py. La revisión no cubrió línea por línea el recuento en las secciones 3 y 4. La cota de Shin es anterior y más fuerte. Siguen pendientes la ganancia en el exponente y el objetivo 1+o(1).
+En PATHS.md se explicita el recuento omitido en la revisión. El término diagonal r|V| de E permanece incluso eliminando todos los pares distintos. Para ahorrar una potencia hace falta evitar la sustitución de los caminos por la energía total, o aumentar el recuento inferior.
